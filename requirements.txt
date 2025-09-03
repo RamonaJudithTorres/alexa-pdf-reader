@@ -1,0 +1,4 @@
+flask
+pdfplumber\
+google-cloud-texttospeech 
+python-dotenv
